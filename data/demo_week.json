@@ -1,0 +1,309 @@
+{
+  "now": "Wed 14:00",
+  "tasks": [
+    {
+      "id": "clean",
+      "title": "整理数据",
+      "duration": 15,
+      "deadline": "Wed 12:00",
+      "difficulty": 1,
+      "importance": 3,
+      "continuous": true,
+      "deps": [],
+      "done": 15,
+      "category": "事务"
+    },
+    {
+      "id": "report",
+      "title": "遥感报告",
+      "duration": 120,
+      "deadline": "Wed 18:00",
+      "difficulty": 3,
+      "importance": 5,
+      "continuous": true,
+      "deps": [
+        "clean"
+      ],
+      "done": 0,
+      "category": "遥感"
+    },
+    {
+      "id": "english",
+      "title": "英语练习",
+      "duration": 30,
+      "deadline": "Wed 17:30",
+      "difficulty": 1,
+      "importance": 2,
+      "continuous": true,
+      "deps": [],
+      "done": 0,
+      "category": "英语"
+    },
+    {
+      "id": "chart",
+      "title": "制图",
+      "duration": 45,
+      "deadline": "Thu 18:00",
+      "difficulty": 2,
+      "importance": 3,
+      "continuous": false,
+      "deps": [
+        "clean"
+      ],
+      "done": 0,
+      "category": "遥感"
+    },
+    {
+      "id": "review",
+      "title": "数据结构复习",
+      "duration": 60,
+      "deadline": "Thu 21:00",
+      "difficulty": 2,
+      "importance": 4,
+      "continuous": false,
+      "deps": [],
+      "done": 0,
+      "category": "数据结构"
+    },
+    {
+      "id": "layout",
+      "title": "实验报告排版",
+      "duration": 45,
+      "deadline": "Fri 12:00",
+      "difficulty": 1,
+      "importance": 2,
+      "continuous": false,
+      "deps": [
+        "review"
+      ],
+      "done": 0,
+      "category": "遥感"
+    },
+    {
+      "id": "group",
+      "title": "小组汇报准备",
+      "duration": 30,
+      "deadline": "Fri 18:00",
+      "difficulty": 2,
+      "importance": 4,
+      "continuous": false,
+      "deps": [
+        "report"
+      ],
+      "done": 0,
+      "category": "小组"
+    }
+  ],
+  "busy": [
+    {
+      "id": "rest-mon-am",
+      "title": "休息",
+      "start": "Mon 00:00",
+      "end": "Mon 07:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-mon-pm",
+      "title": "休息",
+      "start": "Mon 23:00",
+      "end": "Mon 24:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-tue-am",
+      "title": "休息",
+      "start": "Tue 00:00",
+      "end": "Tue 07:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-tue-pm",
+      "title": "休息",
+      "start": "Tue 23:00",
+      "end": "Tue 24:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-wed-am",
+      "title": "休息",
+      "start": "Wed 00:00",
+      "end": "Wed 07:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-wed-pm",
+      "title": "休息",
+      "start": "Wed 23:00",
+      "end": "Wed 24:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-thu-am",
+      "title": "休息",
+      "start": "Thu 00:00",
+      "end": "Thu 07:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-thu-pm",
+      "title": "休息",
+      "start": "Thu 23:00",
+      "end": "Thu 24:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-fri-am",
+      "title": "休息",
+      "start": "Fri 00:00",
+      "end": "Fri 07:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-fri-pm",
+      "title": "休息",
+      "start": "Fri 23:00",
+      "end": "Fri 24:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-sat-am",
+      "title": "休息",
+      "start": "Sat 00:00",
+      "end": "Sat 07:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-sat-pm",
+      "title": "休息",
+      "start": "Sat 23:00",
+      "end": "Sat 24:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-sun-am",
+      "title": "休息",
+      "start": "Sun 00:00",
+      "end": "Sun 07:00",
+      "kind": "rest"
+    },
+    {
+      "id": "rest-sun-pm",
+      "title": "休息",
+      "start": "Sun 23:00",
+      "end": "Sun 24:00",
+      "kind": "rest"
+    },
+    {
+      "id": "wed-clean-done",
+      "title": "整理数据（已完成）",
+      "start": "Wed 07:00",
+      "end": "Wed 07:15",
+      "kind": "completed"
+    },
+    {
+      "id": "qyn-2026-12-21-1-2",
+      "title": "地理信息系统原理 · B501",
+      "start": "Mon 08:00",
+      "end": "Mon 09:45",
+      "kind": "class"
+    },
+    {
+      "id": "qyn-2026-12-21-3-4",
+      "title": "概率统计（理工类） · C305",
+      "start": "Mon 10:00",
+      "end": "Mon 12:00",
+      "kind": "class"
+    },
+    {
+      "id": "qyn-2026-12-21-7-8",
+      "title": "数字地形测量学 · B501",
+      "start": "Mon 16:30",
+      "end": "Mon 18:15",
+      "kind": "class"
+    },
+    {
+      "id": "qyn-2026-12-22-3-4",
+      "title": "英语学术交流 · E204",
+      "start": "Tue 10:00",
+      "end": "Tue 12:00",
+      "kind": "class"
+    },
+    {
+      "id": "qyn-2026-12-22-5-6",
+      "title": "数据结构与算法 · A303",
+      "start": "Tue 14:15",
+      "end": "Tue 16:00",
+      "kind": "class"
+    },
+    {
+      "id": "qyn-2026-12-22-7-8",
+      "title": "遥感原理与方法 · B210",
+      "start": "Tue 16:30",
+      "end": "Tue 18:15",
+      "kind": "class"
+    },
+    {
+      "id": "qyn-2026-12-23-1-2",
+      "title": "大学物理（工）下 · D404",
+      "start": "Wed 08:00",
+      "end": "Wed 09:45",
+      "kind": "class"
+    },
+    {
+      "id": "qyn-2026-12-23-3-4",
+      "title": "体育 · 校内(户外)",
+      "start": "Wed 10:00",
+      "end": "Wed 12:00",
+      "kind": "class"
+    },
+    {
+      "id": "qyn-2026-12-24-2-4",
+      "title": "毛泽东思想和中国特色社会主义理论体系概论 · F405",
+      "start": "Thu 08:45",
+      "end": "Thu 12:00",
+      "kind": "class"
+    },
+    {
+      "id": "qyn-2026-12-25-1-2",
+      "title": "地理信息系统原理 · B501",
+      "start": "Fri 08:00",
+      "end": "Fri 09:45",
+      "kind": "class"
+    },
+    {
+      "id": "qyn-2026-12-25-3-4",
+      "title": "大学物理（工）下 · D404",
+      "start": "Fri 10:00",
+      "end": "Fri 12:00",
+      "kind": "class"
+    },
+    {
+      "id": "qyn-2026-12-25-5-6",
+      "title": "人工智能导论（理工） · E202",
+      "start": "Fri 14:15",
+      "end": "Fri 16:00",
+      "kind": "class"
+    },
+    {
+      "id": "wed-lunch",
+      "title": "午餐",
+      "start": "Wed 12:00",
+      "end": "Wed 13:00",
+      "kind": "rest"
+    },
+    {
+      "id": "wed-preview",
+      "title": "课程预习（已完成）",
+      "start": "Wed 13:00",
+      "end": "Wed 14:00",
+      "kind": "completed"
+    }
+  ],
+  "timetable_source": {
+    "system": "QYN 中控机",
+    "file": "~/qyn/agent/data/schedule.json",
+    "pulled_at": "2026-12-16 19:52",
+    "week": "2026-12-21 至 2026-12-27",
+    "note": "课程与教室来自 QYN dated_sessions；15 分钟槽边界按开始向下、结束向上取整；原始时间见该文件。"
+  }
+}

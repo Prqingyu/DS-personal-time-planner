@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# 本机测试版、课程提交包与内部构建工作区
+本地测试版/
+提交包/
+打开本地测试版.cmd
+本机测试入口.md
+_work/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.swp
